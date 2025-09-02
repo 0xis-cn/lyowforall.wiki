@@ -10,4 +10,4 @@
 | monthLengths(year) | Length of each month | monthLengths(2000) = [31, 29, ..., 31] |
 | monthAliases(year) | Display name of month | monthAliases() = ["January", "February", ..., "December"] |
 | dayCaptions(start, count) | As a secondary calendar, generate `count` days since the Julian day of `start` | dayCaptions(2451575, 3) = [31, "February", 2] |
-| appointedDays(year, month) | Display name of days in a month | |
+| appointedDays(year, month) | Display name of days in a month<br>(Distinction to dayAliases may be changed) | |
