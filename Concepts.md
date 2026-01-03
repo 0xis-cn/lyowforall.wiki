@@ -1,0 +1,1 @@
+A **logical month** is expected to be displayed in a page. For example, a *chay* in Septimal calendar, or, well, a month in Nya calendar.
